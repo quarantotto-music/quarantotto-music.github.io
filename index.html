@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<!--
+  COME SI MODIFICA QUESTA PAGINA
+  - Ogni schermata è un blocco <section> con un commento sopra che dice cos'è.
+  - Per cambiare una frase: si cambia il testo dentro il blocco, nient'altro.
+  - Per togliere una schermata: si cancella il suo <section> intero.
+  - Colori, grandezze e spazi stanno in cima a css/stile.css (le righe che iniziano con «--»).
+  - Niente viene caricato da altri siti: caratteri di sistema, immagini nella cartella immagini/.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="color-scheme" content="dark">
+<title>48 · Il pezzo è finito. E adesso?</title>
+<meta name="description" content="48 porta chi fa musica dal pezzo al giorno in cui esce. Tu fai la musica, il resto lo facciamo insieme.">
+<link rel="icon" href="immagini/icona.png">
+<link rel="apple-touch-icon" href="immagini/icona.png">
+<link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+
+<!-- ===== 1 · APERTURA: il gancio ===== -->
+<header class="schermata apertura" id="inizio">
+  <div class="colonna">
+    <p class="marchio"><img src="immagini/emblema.png" alt="" width="44" height="44"><span>48</span></p>
+    <h1>Il pezzo<br>è finito.<br><em>E adesso?</em></h1>
+    <p class="sotto">48 ti porta dal pezzo al giorno in cui esce.<br>Tu fai la musica. Il resto lo facciamo insieme.</p>
+  </div>
+  <p class="scorri" aria-hidden="true"><span></span></p>
+</header>
+
+<main>
+
+<!-- ===== 2 · COSA RISOLVIAMO: quattro ganci, uno per schermata ===== -->
+<section class="schermata gancio" id="posto">
+  <div class="colonna entra">
+    <p class="etichetta">01 · Il posto</p>
+    <h2>I tuoi pezzi vivono nelle note del telefono.</h2>
+    <p class="sotto">Sparsi, senza ordine, facili da perdere.<br><strong>In 48 ogni pezzo ha il suo posto, al sicuro.</strong> E da lì parte tutto.</p>
+  </div>
+</section>
+
+<section class="schermata gancio" id="piano">
+  <div class="colonna entra">
+    <p class="etichetta">02 · Il giorno</p>
+    <h2>Tanti singoli.<br>Nessun piano.</h2>
+    <p class="sotto">Non sai quale far uscire, né quando.<br><strong>Scegli il giorno:</strong> da lì nasce cosa pubblicare prima e cosa dopo. Ogni canzone si lancia da sola.</p>
+  </div>
+</section>
+
+<section class="schermata gancio" id="video">
+  <div class="colonna entra">
+    <p class="etichetta">03 · Il video</p>
+    <h2>Il video è la parte più difficile.</h2>
+    <p class="sotto">Cosa giro? Come? Chi lo monta?<br><strong>48 ti fa vedere il video,</strong> ti guida mentre lo riprendi con il telefono, e poi lo monta.</p>
+  </div>
+</section>
+
+<section class="schermata gancio" id="insieme">
+  <div class="colonna entra">
+    <p class="etichetta">04 · Insieme</p>
+    <h2>Tutti ti dicono cosa fare. Nessuno lo fa con te.</h2>
+    <p class="sotto">Di consigli ne hai già abbastanza.<br><strong>48 non ti lascia una lista:</strong> fa il lavoro insieme a te, un passo alla volta.</p>
+  </div>
+</section>
+
+<!-- ===== 3 · IL PATTO: le tre stanze, mostrate con il comando dell'app ===== -->
+<section class="schermata patto" id="patto">
+  <div class="colonna larga">
+    <div class="entra">
+      <p class="etichetta">Il patto</p>
+      <h2>Tu fai una cosa.<br>Noi l'altra.</h2>
+    </div>
+
+    <div class="due">
+      <!-- Il disegno: il pomello si sposta e apre le tre stanze -->
+      <div class="palco" aria-hidden="true">
+        <span class="verso su">Identità</span>
+        <span class="verso sx">Lancia</span>
+        <span class="verso dx">Gira</span>
+        <div class="pillola"></div>
+        <div class="pomello"><img src="immagini/emblema.png" alt="" width="40" height="40"></div>
+      </div>
+
+      <ol class="stanze">
+        <li class="stanza r-su">
+          <span class="nome">Identità</span>
+          <span class="frase">Tu fai i pezzi e noi l'identità.</span>
+        </li>
+        <li class="stanza r-sx">
+          <span class="nome">Lancia</span>
+          <span class="frase">Scegli quando, noi sviluppiamo il come.</span>
+        </li>
+        <li class="stanza r-dx">
+          <span class="nome">Gira</span>
+          <span class="frase">Scegli il video e noi lo montiamo.</span>
+        </li>
+      </ol>
+    </div>
+
+    <p class="filo entra">I pezzi danno l'identità. L'identità guida il lancio. Il lancio dice cosa girare.</p>
+  </div>
+</section>
+
+<!-- ===== 4 · UN POLLICE SOLO ===== -->
+<section class="schermata gancio pollice" id="pollice">
+  <div class="colonna entra">
+    <p class="etichetta">Come si usa</p>
+    <h2>Tutto con un pollice.</h2>
+    <p class="sotto">Niente menu. Niente chat. Niente da scrivere per farti capire.<br><strong>Un comando solo, sempre lo stesso.</strong></p>
+    <ul class="gesti">
+      <li><b>←</b> torni</li>
+      <li><b>↑</b> fai</li>
+      <li><b>→</b> vai</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 5 · COSA CREDIAMO: la filosofia in tre righe ===== -->
+<section class="schermata credo" id="credo">
+  <div class="colonna larga">
+    <p class="etichetta entra">Cosa crediamo</p>
+    <ul class="righe">
+      <li class="entra">
+        <h3>Si spiega mostrando.</h3>
+        <p>Niente istruzioni da leggere: vedi cosa succede, e lo fai.</p>
+      </li>
+      <li class="entra">
+        <h3>Non promettiamo numeri.</h3>
+        <p>Quelli li decide il pezzo. Noi facciamo in modo che il lavoro intorno venga fatto, e bene.</p>
+      </li>
+      <li class="entra">
+        <h3>Poco, fatto bene.</h3>
+        <p>Ogni cosa sta dove sta per una ragione. Se non serve, non c'è.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 6 · CHIUSA: il nome ===== -->
+<section class="schermata chiusa" id="nome">
+  <div class="colonna entra">
+    <img class="cerchio" src="immagini/emblema.png" alt="Il logo di 48: un cerchio di figure che camminano insieme" width="132" height="132">
+    <h2>Fare un quarantotto.</h2>
+    <p class="sotto">In italiano vuol dire ribaltare tutto.<br>Il cerchio è un gruppo di amici con lo stesso scopo.</p>
+    <p class="stato">48 è in costruzione.</p>
+  </div>
+</section>
+
+</main>
+
+</body>
+</html>
